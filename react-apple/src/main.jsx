@@ -1,7 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import "jquery"
-import "bootstrap/dist/js/bootstrap.js"
+import "jquery";
+import "bootstrap/dist/js/bootstrap.js";
 import "bootstrap/dist/css/bootstrap.css";
 import "./index.css";
 import App from "./App.jsx";
