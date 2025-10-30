@@ -1,5 +1,10 @@
 import flag from "../../src/Resources/images/icons/16.png";
+import "./Footer.css";
+import "./script";
+import attachToggle from "./script";
+
 function Footer() {
+  attachToggle();
   return (
     <footer className="footer-wrapper">
       <div className="container">

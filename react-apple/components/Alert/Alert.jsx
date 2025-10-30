@@ -1,7 +1,5 @@
 import React from "react";
-import "../../src/Resources/css/bootstrap.css"
-import "../../src/Resources/css/styles.css";
-import "./Alert.module.css";
+import "./Alert.css";
 
 function Alert() {
   return (

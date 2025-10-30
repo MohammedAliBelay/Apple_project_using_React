@@ -1,13 +1,11 @@
 import logo from "../../src/Resources/images/icons/logo-sm.png";
 import search from "../../src/Resources/images/icons/search-icon-sm.png";
 import cart from "../../src/Resources/images/icons/cart-sm.png";
-import styles from "./Header.module.css"
+import "./Header.css";
 
 function Header() {
   return (
     <div className="nav-wrapper fixed-top">
-      <div className = {styles.myclass}> 
-      </div>
       <div className="container">
         <nav className="navbar navbar-toggleable-sm navbar-expand-md">
           <button

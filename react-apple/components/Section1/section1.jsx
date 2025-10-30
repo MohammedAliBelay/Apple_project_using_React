@@ -1,5 +1,5 @@
 import React from "react";
-
+import "./Section1.css";
 function section1() {
   return (
     <section className="first-hightlight-wrapper">

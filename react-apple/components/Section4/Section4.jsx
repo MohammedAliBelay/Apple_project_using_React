@@ -1,5 +1,5 @@
 import React from "react";
-
+import "./Section4.css";
 function Section4() {
   return (
     <section className="fourth-heghlight-wrapper">

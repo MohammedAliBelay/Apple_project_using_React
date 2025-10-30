@@ -1,3 +1,4 @@
+import $ from "jquery";
 function attachToggle() {
   if ($(window).width() <= 768) {
     $(".footer-links-wrapper h3")
@@ -18,6 +19,4 @@ $(window).resize(function () {
 
   attachToggle();
 });
-
-
-
+export default attachToggle;

@@ -1,10 +1,4 @@
 import { useState } from "react";
-
-import "../src/Resources/css/bootstrap.css";
-import "../src/Resources/css/styles.css";
-import "../components/Footer/Footer.module.css";
-import "../components/Section6/Section6.module.css"
-import "../components/Alert/Alert.module.css";
 import Header from "../components/Header/Header.jsx";
 import Alert from "../components/Alert/Alert.jsx";
 import Section1 from "../components/Section1/section1.jsx";

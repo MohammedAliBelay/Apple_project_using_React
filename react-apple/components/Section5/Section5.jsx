@@ -2,6 +2,7 @@ import React from "react";
 import AppleTvLogo from "../../src/Resources/images/icons/apple-tv-logo.png";
 import Watch from "../../src/Resources/images/icons/watch-series5-logo.png";
 import Banker from "../../src/Resources/images/home/banker.png";
+import "./Section5.css";
 function Section5() {
   return (
     <section className="fifth-heghlight-wrapper">

@@ -1,5 +1,6 @@
 import React from "react";
 import Arcade from "../../src/Resources/images/icons/arcade.png";
+import "./Section6.css"
 function Section6() {
   return (
     <section className="sixth-heghlight-wrapper">
